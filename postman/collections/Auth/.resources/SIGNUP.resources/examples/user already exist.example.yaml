@@ -1,0 +1,34 @@
+$kind: http-example
+request:
+  url: http://localhost:5000/api/auth/signup
+  method: POST
+  body:
+    type: json
+    content: "{\r
+
+      \    \"name\": \"Ahmad Akhtar\",\r
+
+      \    \"email\": \"360akhtar@gmail.com\",\r
+
+      \    \"password\": \"123456\"\r
+
+      }"
+response:
+  statusCode: 400
+  statusText: Bad Request
+  headers:
+    X-Powered-By: Express
+    Content-Type: application/json; charset=utf-8
+    Content-Length: "49"
+    ETag: W/"31-WKEMg8zALB1Ko0WjUHi/6RBGHVc"
+    Date: Sun, 29 Nov 2026 08:30:17 GMT
+    Connection: keep-alive
+    Keep-Alive: timeout=5
+  body:
+    type: json
+    content: |-
+      {
+        "success": false,
+        "message": "User already exists"
+      }
+order: 2000
